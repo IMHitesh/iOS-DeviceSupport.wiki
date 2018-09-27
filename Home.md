@@ -68,6 +68,6 @@ Welcome to the iOS-DeviceSupport wiki!
 * The above directory is the real version of iOS that Xcode supports real machine debugging, as shown below:
 * Then copy the latest DeviceSupport file to this directory through other channels to debug with the latest iOS device.
 
-![](https://ighibli.github.io/2017/03/28/Could-not-locate-device-support-files/support.jpg)
+![](https://i.stack.imgur.com/gcATf.png)
 
 Is it very convenient, saving the trouble of updating Xcode. what? You can't find a new Device Support file! Ok, you can copy it out from your friend's latest Xcode, or download my share. 😜
