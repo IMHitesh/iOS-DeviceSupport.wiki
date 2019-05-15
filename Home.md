@@ -70,4 +70,4 @@ Welcome to the iOS-DeviceSupport wiki!
 
 ![](https://i.stack.imgur.com/gcATf.png)
 
-Is it very convenient, saving the trouble of updating Xcode. what? You can't find a new Device Support file! Ok, you can copy it out from your friend's latest Xcode, or download my share. 😜
+Is it very convenient, saving the trouble of updating Xcode. what? You can't find a new Device Support file! Ok, you can copy it out from your friend's latest Xcode, or download from here. 😜
